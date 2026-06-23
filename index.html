@@ -37,17 +37,23 @@
             width: 900px;
             height: 350px;
             overflow: hidden;
-            border: 2px solid floralwhite;
+            background-color: floralwhite;
+            border: 1px solid floralwhite;
             border-radius: 16px;
+            gap: 1px;
         }
 
         .flex-item{
             flex: 1;
-            border: 1px solid floralwhite;
+            
             position: relative;
             overflow: hidden;
             transition: all ease 0.3s;
         }
+
+        
+
+
 
         .flex-item img{
             height: 360px;
@@ -125,11 +131,11 @@
     <div id="gallery" class="flex-gallery">
 
         <div class="flex-item"
-         data-title="Alpine Forest"
-         data-description="A crisp winters day in the Alpine regions of New Zealands deep southern Fiordland."
-         data-credit="Kia-ora Bro"
+         data-title="Golden Forest"
+         data-description="Sunlight streams through a georgous forest of yellowing leaves, gilding the atmosphere with golden delight."
+         data-credit="Kimmy Strange"
          >
-            <img src="forest-images/Alpine Forest.jpg">
+            <img src="forest-images/Yellow Forest.jpg">
         </div>
 
         <div class="flex-item"
@@ -164,6 +170,8 @@
             <img src="forest-images/Cherry Blossoms.jpg">
         </div>
 
+        
+
     </div>
 
     <dialog id="pop-up" closedby="any">
@@ -182,7 +190,7 @@
 
     </dialog>
 
-
+ 
     <script>
 
         let gallery = document.getElementById("gallery");
